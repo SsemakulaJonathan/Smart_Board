@@ -1,0 +1,10 @@
+.gradle/
+.idea/
+local.properties
+**/build/
+*.apk
+reference/hisense-unpacked/
+reference/hisense-unpacked-manifest.txt
+reference/hisense-unpacked-resources.txt
+.DS_Store
+/app/src/main/assets/myscript/
